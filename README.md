@@ -1,7 +1,7 @@
 # Options Toolkit: Implied Volatility and the S&P 500 Volatility Skew
 
 Built a Black-Scholes pricer and three implied-volatility solvers from scratch, tested them
-on 1,600+ synthetic options, then applied them to real S&P 500 option data to measure the
+on 544 synthetic options, then applied them to real S&P 500 option data to measure the
 volatility skew.
 
 ![Volatility smile](figures/vol_smile.png)
